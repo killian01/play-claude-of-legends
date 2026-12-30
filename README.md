@@ -8,7 +8,7 @@
 
 [Join the Discord](https://discord.gg/uURYY5qYJE)
 
-![Three champions loose their ultimates](images/key-art.jpg)
+[![Dain and Ashvyn fall toward the Wanderseed, the small planet of the battle royale](images/battle-royale.jpg)](https://claudeoflegends.com/)
 
 </div>
 
